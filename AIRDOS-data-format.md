@@ -32,21 +32,22 @@ s.n. | 16 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Seri
 
 ### $CANDY - dosimeter data
 
-`$CANDY, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
+`$CANDY, <measurement No.> , <uptime>,  <1-st ch.>, <2-nd ch.>, <3-rd ch.>,..., <filter suppressions>, <flux>, <position of the 1-st channel>` 
 
 There is a message with measured data.  
 
 Value | Range | type |Note
 --- | --- | --- | ---
 $HKSD | fix | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
-measurement No. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
-uptime | 0..4294967295 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
-filter suppressions | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of ussage of digital filter for double peak suppression
-position of the 1-st channel | 0..511 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
-1-st ch. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of events in 1-st ch.
-2-nd ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 2-nd ch.
+measurement No. | 0..65535 | Dec |
+uptime | 0..4294967295 | Dec |
+1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
+2-nd ch. | 0..65535 |  Dec |Number of events in 2-nd ch.
 ... | ... |
-256-th ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 256-th ch.
+256-th ch. | 0..65535 |  Dec |Number of events in 256-th ch.
+filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for double peak suppression
+flux | 0..65535 | Dec |
+position of the 1-st channel | 0..511 | Dec |
 
 ### $GPRMC, $GPGGA, $GPVTG,... - NMEA messages
 
@@ -61,5 +62,5 @@ There is a message with run time in seconds for purpose time synchronisation wit
 Value | Length | Type |Note
 --- | --- | --- | ---
 $TIME | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
-seconds | 5 B | Dec | time in seconds from power-on
+seconds | 4 B | Dec | time in seconds from power-on
 
