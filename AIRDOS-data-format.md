@@ -17,3 +17,34 @@ $GPGGA,153900.00,5721.31916,N,01655.52972,E,1,05,3.68,11523.3,M,30.0,M,,*5F
 $GPGSA,A,3,23,09,19,17,01,,,,,,,,4.57,3.68,2.71*0A
 $TIME,5759
 ```
+### $AIRDOS - power on initial message
+
+`$AIRDOS,<data format version>,<git hash>,<s.n.>`
+
+There is a message with initial protocol information. 
+
+Value | Length | Type |Note
+--- | --- | --- | ---
+$AIRDOS | 7 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+data format version |  1 - 10 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Version of data format
+git hash | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Git hash tag from source file
+s.n. | 16 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Serial number of this specific piece of hardware
+
+### $CANDY - dosimeter data
+
+`$CANDY, <measurement No.> , <uptime>, <filter suppressions>, <position of the 1-st channel>, <1-st ch.>, <2-nd ch.>, <3-rd ch.>,...` 
+
+There is a message with measured data.  
+
+Value | Range | type |Note
+--- | --- | --- | ---
+$HKSD | fix | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+measurement No. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+uptime | 0..4294967295 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+filter suppressions | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of ussage of digital filter for double peak suppression
+position of the 1-st channel | 0..511 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |
+1-st ch. | 0..65535 | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Number of events in 1-st ch.
+2-nd ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 2-nd ch.
+... | ... |
+50-th ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 50-th ch.
+
