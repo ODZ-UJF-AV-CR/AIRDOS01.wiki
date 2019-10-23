@@ -17,7 +17,7 @@ $GPGGA,153900.00,5721.31916,N,01655.52972,E,1,05,3.68,11523.3,M,30.0,M,,*5F
 $GPGSA,A,3,23,09,19,17,01,,,,,,,,4.57,3.68,2.71*0A
 $TIME,5759
 ```
-### $AIRDOS - power on initial message
+### $AIRDOS - power-on initial message
 
 `$AIRDOS,<data format version>,<git hash>,<s.n.>`
 
