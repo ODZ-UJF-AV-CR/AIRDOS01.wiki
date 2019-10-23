@@ -48,3 +48,18 @@ position of the 1-st channel | 0..511 | [Hex](https://github.com/ODZ-UJF-AV-CR/S
 ... | ... |
 50-th ch. | 0..65535 |  [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) |Number of events in 50-th ch.
 
+### $GPRMC, $GPGGA, $GPVTG,... - NMEA messages
+
+Please [NMEA documentation](http://aprs.gids.nl/nmea/).
+
+### $TIME - time from power-on 
+
+`$TIME,<seconds>`
+
+There is a message with run time in seconds for purpose time synchronisation with real time in NMEA messages. 
+
+Value | Length | Type |Note
+--- | --- | --- | ---
+$TIME | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+seconds | 5 B | Dec | time in second from power-on
+
