@@ -27,7 +27,7 @@ Value | Length | Type |Note
 --- | --- | --- | ---
 $AIRDOS | 7 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
 data format version |  1 - 10 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Version of data format
-git hash | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Git hash tag from source file
+git hash | 4 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Git hash tag of source file
 s.n. | 16 B | [Hex](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Hex) | Serial number of this specific piece of hardware
 
 ### $CANDY - dosimeter data
