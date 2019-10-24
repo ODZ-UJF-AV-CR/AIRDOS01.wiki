@@ -38,7 +38,7 @@ There is a message with measured data.
 
 Value | Range | type |Note
 --- | --- | --- | ---
-$HKSD | fix | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
+$CANDY | 6 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
 measurement No. | 0..65535 | Dec |
 uptime | 0..4294967295 | Dec |
 1-st ch. | 0..65535 | Dec | Number of events in 1-st ch.
