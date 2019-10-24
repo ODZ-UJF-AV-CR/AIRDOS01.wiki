@@ -57,7 +57,7 @@ Please see [NMEA documentation](http://aprs.gids.nl/nmea/).
 
 `$TIME,<seconds>`
 
-There is a message with run time in seconds for purpose time synchronisation with real time in NMEA messages. 
+There is a message with run time in seconds for purpose of time synchronisation with real time obtained from NMEA messages. 
 
 Value | Length | Type |Note
 --- | --- | --- | ---
