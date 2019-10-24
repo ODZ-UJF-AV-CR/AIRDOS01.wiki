@@ -62,5 +62,5 @@ There is a message with run time in seconds for purpose time synchronisation wit
 Value | Length | Type |Note
 --- | --- | --- | ---
 $TIME | 5 B | [Char](https://github.com/ODZ-UJF-AV-CR/SPACEDOS01/wiki/Char) | Header
-seconds | 4 B | Dec | time in seconds from power-on
+seconds | 0..4294967295 | Dec | time in seconds from power-on
 
